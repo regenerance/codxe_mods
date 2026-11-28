@@ -13,6 +13,7 @@ At the start of a round, Myers gets a short release countdown while survivors ar
 - `scripts/_hooks.gsc`, game hooks for damage, loadouts, teams, and round flow
 - `scripts/_finalkillcam.gsc`, final killcam and intermission behavior
 - `scripts/utils.gsc`, shared helper functions
+- `maps/mp/gametypes/_rank.gsc`, the gametype override that starts the Myers scripts and handles rank/XP functions
 
 ## Gameplay dvars
 
@@ -31,5 +32,3 @@ For example, set `m_graceperiod 10` and `m_random_timer 5` to shorten the wait b
 ## Settings controlled by the script
 
 The mode switches `g_gametype` to `sd` if needed. After prematch it sets the Search and Destroy time, round, win, and score limits to `0`, disables hardpoints, and changes the team names to Myers and Survivors. Those values are reset by the script, so edit `scripts/main.gsc` if you want different limits or team labels.
-
-
