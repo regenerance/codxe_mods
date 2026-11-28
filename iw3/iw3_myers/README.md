@@ -34,3 +34,6 @@ For example, set `m_graceperiod 10` and `m_random_timer 5` to shorten the wait b
 ## Settings controlled by the script
 
 The mode switches `g_gametype` to `sd` if needed. After prematch it sets the Search and Destroy time, round, win, and score limits to `0`, disables hardpoints, and changes the team names to Myers and Survivors. Those values are reset by the script, so edit `scripts/main.gsc` if you want different limits or team labels.
+
+## Known Bugs
+- Damage callbacks will need to be fixed to stop the weird death animation bug, I will push this eventually.
