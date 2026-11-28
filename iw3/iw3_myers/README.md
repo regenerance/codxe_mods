@@ -1,5 +1,7 @@
 ﻿# Michael Myers for Call of Duty 4
 
+ ***ATTENTION: Requires GITHUB version for replaceFunc (will not work on current released codxe.xex)***
+
 This mod turns Search and Destroy into a Michael Myers round. One player is picked as Myers, and the rest try to stay alive. Myers hunts them with a cleaver. Survivors spawn with fists and cannot damage players during the hunt.
 
 When only one survivor remains, the game announces the 1v1 and enables team radar. The last survivor can kill Myers with a melee hit. If Myers wins the 1v1, the mode assigns the Myers role to the player recorded as Myers's first kill and moves the other Myers-side players back to the survivor side.
